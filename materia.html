@@ -1,0 +1,147 @@
+<form action="materia_insertar.php" method="POST">
+    <label>Nombre de la materia:</label>
+    <input type="text" name="nombre_materia" required><br><br>
+
+    <label>Créditos:</label>
+    <input type="number" name="creditos" required><br><br>
+
+    <label>Horas por semana:</label>
+    <input type="number" name="horas_semana" required><br><br>
+
+    <button type="submit">Guardar</button>
+     <a href="menu.html">Menu</a>
+    
+</form>
+
+
+<style>
+/* Fuente moderna */
+
+body{
+    background: linear-gradient(135deg, #f56d6d, #be0a70);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor */
+.form-container{
+    background: rgba(255, 255, 255, 0.9);
+    width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    position: relative;
+    overflow: hidden;
+    animation: fadeIn 0.7s ease;
+}
+
+/* Brillitos */
+.form-container::before{
+    content: "✦ ✧ ✦ ✧";
+    position: absolute;
+    top: -20px;
+    right: -10px;
+    font-size: 40px;
+    color: rgba(255,255,255,0.6);
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.3; transform: rotate(5deg); }
+    to   { opacity: 1; transform: rotate(-5deg); }
+}
+
+/* Animación de entrada */
+@keyframes fadeIn{
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Título */
+.form-container h2{
+    text-align: center;
+    font-weight: 600;
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #3a3a3a;
+}
+
+/* Etiquetas */
+label{
+    font-weight: 600;
+    display: block;
+    margin-top: 15px;
+    color: #555;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="number"]{
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 2px solid #aacbff;
+    background: #f7faff;
+    margin-top: 5px;
+    font-size: 15px;
+    transition: .25s;
+}
+
+input:focus{
+    border-color: #7aa7ff;
+    box-shadow: 0 0 12px rgba(122,167,255,0.5);
+    outline: none;
+}
+
+/* Botones */
+button, .btn-menu{
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: linear-gradient(135deg, #b4d6ff, #92c5ff);
+    border: none;
+    color: #2c2c2c;
+    font-size: 17px;
+    font-weight: 600;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform .2s, box-shadow .2s;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efecto brillitos en los botones */
+button::after,
+.btn-menu::after{
+    content: "✨";
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    opacity: 0.7;
+    font-size: 25px;
+    animation: sparkle 1.6s infinite alternate;
+}
+
+@keyframes sparkle {
+    from { opacity: 0.4; transform: rotate(10deg); }
+    to   { opacity: 1; transform: rotate(-10deg); }
+}
+
+button:hover,
+.btn-menu:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(100,140,255,0.4);
+}
+
+/* Estilo del botón de menú */
+.btn-menu{
+    text-align: center;
+    display: block;
+    text-decoration: none;
+}
+
+ </style>

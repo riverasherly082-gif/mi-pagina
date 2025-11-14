@@ -1,0 +1,274 @@
+
+
+
+<style>
+
+/* CSS: pega esto en tu <style> o archivo .css */
+
+/* centrado de la página */
+body {
+  min-height: 100vh;
+  margin: 0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(120deg,#16325c,#274a8a);
+  font-family: "Poppins", sans-serif;
+}
+
+/* -------------------------------------------------
+   contenedor-mov -> se MUEVE lateralmente (translateX)
+   ------------------------------------------------- */
+.contenedor-mov {
+  /* ocupa el centro */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* tamaño del bloque */
+  width: 420px;
+}
+
+/* animación lateral: más rápida y pronunciada */
+.contenedor-mov {
+  animation: mover-lateral 1.8s ease-in-out infinite;
+}
+@keyframes mover-lateral {
+  0%   { transform: translateX(0); }
+  25%  { transform: translateX(-18px); }
+  50%  { transform: translateX(18px); }
+  75%  { transform: translateX(-18px); }
+  100% { transform: translateX(0); }
+}
+
+/* -------------------------------------------------
+   caja-pulso -> aplica el pulso (scale)
+   ------------------------------------------------- */
+.caja-pulso {
+  width: 100%;
+  border-radius: 18px;
+  padding: 28px 30px;
+  background: rgba(6,18,36,0.85); /* oscuro translúcido */
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5), 0 6px 12px rgba(0,0,0,0.3);
+  color: #fff;
+  transform-origin: center;
+  animation: pulso-rapido 1.4s ease-in-out infinite;
+}
+
+@keyframes pulso-rapido {
+  0%,100% { transform: scale(1); }
+  50%     { transform: scale(1.04); }
+}
+
+/* -------------------------------------------------
+   contenido-entrada -> entrada (fade + subir)
+   ------------------------------------------------- */
+.contenido-entrada {
+  opacity: 0;
+  transform: translateY(24px);
+  /* duración de entrada rápida */
+  animation: aparecer 0.55s ease-out forwards;
+}
+
+@keyframes aparecer {
+  0% { opacity: 0; transform: translateY(24px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* estilos internos (botones/links) */
+.contenido-entrada h1{
+  margin: 0 0 6px 0;
+  font-size: 26px;
+  color: #f6f9ff;
+  text-align: center;
+}
+
+.contenido-entrada p{
+  margin: 0 0 18px 0;
+  color: #cfe3ff;
+  text-align:center;
+  font-style: italic;
+}
+
+/* lista / links */
+nav ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li{
+  margin: 10px 0;
+}
+
+nav ul li a{
+  display:inline-block;
+  width: 72%;
+  padding: 10px 12px;
+  background: #0e6b79;
+  color: #eaf7fb;
+  text-decoration: none;
+  border-radius: 10px;
+  border: 2px solid rgba(255,255,255,0.06);
+  box-shadow: 0 6px 14px rgba(2,18,28,0.45);
+  font-weight: 600;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+nav ul li a:hover{
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #d9b3ff, #f3d1ff);
+    font-family: "Poppins", sans-serif;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    width: 450px;
+    padding: 35px 40px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 25px;
+    text-align: center;
+
+    /* Glow */
+    box-shadow:
+        0 0 15px rgba(255, 255, 255, 0.9),
+        0 0 30px #d1a6ff,
+        0 0 50px #c27bff;
+
+    /* Animación */
+    animation: flotar 4s ease-in-out infinite;
+}
+
+.contenedor h1 {
+    color: #a636ff;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.contenedor p {
+    color: #444;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 10px 0;
+}
+
+nav ul li a {
+    display: block;
+    padding: 12px;
+    background: #f3e2ff;
+    border: 2px solid #d5a4ff;
+    border-radius: 18px;
+    text-decoration: none;
+    color: #6d22b9;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    transform: scale(1.07);
+    background: #e7c6ff;
+    box-shadow: 0 0 15px #d9a2ff;
+}
+
+/* ANIMACIÓN DEL CONTENEDOR */
+@keyframes flotar {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+/* BOTONES */
+.btn {
+  display: block;
+  width: 200px;
+  margin: 10px auto;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+
+  background: linear-gradient(135deg, #8f5cf8, #b87fff);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(150, 100, 255, 0.4);
+  transition: 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(150, 100, 255, 0.55);
+  background: linear-gradient(135deg, #a977ff, #c999ff);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+
+
+</style>
+
+</style>
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Menú Principal</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<center> 
+<body>
+  
+  <nav>
+    
+  <div class="contenedor">
+    <h1 class="titulo">Sistema de Gestión y Calificación</h1>
+    <ul class="menu">
+       <center> 
+      <li><a class="boton" href="alumnos_listar.php">Alumnos</a></li>
+      <li><a class="boton" href="docentes_listar.php">Docentes</a></li>
+      <li><a class="boton" href="materia_listar.php">Materias</a></li>
+      <li><a class="boton" href="calificaciones_listar.php">Calificaciones</a></li>
+      <li><a class="boton" href="consultas_personalizadas.php">Consultas</a></li>
+      </center> 
+    </ul>
+    
+    </nav>
+     
+    <p class="mensaje">¡Hola, esta es mi página!</p>
+  </div>
+</body>
+</center>
+</html>
+
+
+
+
